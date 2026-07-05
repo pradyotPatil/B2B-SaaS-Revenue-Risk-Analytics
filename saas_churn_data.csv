@@ -1,0 +1,1001 @@
+CustomerID,CompanyName,Segment,ContractType,MRR,MonthlyLogins,UsageDrop%,SupportTicketsRaised,NPS_Score,Churn_Label
+COMP_0001,Apex Industries 1,Mid-Market,Annual,3126,20,5,5,9,0
+COMP_0002,Alpha Logistics 2,SMB,Annual,1425,20,13,7,5,0
+COMP_0003,Global Tech Solutions 3,SMB,Monthly,1007,9,5,8,8,0
+COMP_0004,Apex Industries 4,Mid-Market,Monthly,4726,25,7,5,10,0
+COMP_0005,Alpha Logistics 5,Enterprise,Monthly,8291,24,10,8,6,0
+COMP_0006,Global Tech Solutions 6,Enterprise,Monthly,13461,17,3,3,10,0
+COMP_0007,Apex Industries 7,Enterprise,Monthly,5631,4,70,9,3,1
+COMP_0008,Alpha Logistics 8,SMB,Monthly,665,16,13,7,9,0
+COMP_0009,Global Tech Solutions 9,Mid-Market,Annual,1509,26,6,8,6,0
+COMP_0010,Apex Industries 10,SMB,Annual,961,13,53,5,6,1
+COMP_0011,Alpha Logistics 11,Enterprise,Annual,12896,13,1,1,5,0
+COMP_0012,Global Tech Solutions 12,SMB,Monthly,613,23,1,5,8,0
+COMP_0013,Apex Industries 13,SMB,Monthly,932,27,10,3,6,0
+COMP_0014,Alpha Logistics 14,Mid-Market,Annual,2166,10,5,0,7,0
+COMP_0015,Global Tech Solutions 15,Enterprise,Monthly,14032,20,7,7,5,0
+COMP_0016,Apex Industries 16,Enterprise,Monthly,10347,25,0,8,5,0
+COMP_0017,Alpha Logistics 17,Mid-Market,Annual,3676,12,59,12,5,1
+COMP_0018,Global Tech Solutions 18,Mid-Market,Annual,2100,10,41,6,1,1
+COMP_0019,Apex Industries 19,Mid-Market,Monthly,4152,7,80,11,2,1
+COMP_0020,Alpha Logistics 20,Mid-Market,Annual,1826,16,11,6,9,0
+COMP_0021,Global Tech Solutions 21,Mid-Market,Monthly,2479,22,1,4,5,0
+COMP_0022,Apex Industries 22,Enterprise,Annual,10560,17,1,6,7,0
+COMP_0023,Alpha Logistics 23,Mid-Market,Monthly,2128,21,6,8,10,0
+COMP_0024,Global Tech Solutions 24,Mid-Market,Monthly,3129,3,43,10,2,1
+COMP_0025,Apex Industries 25,Mid-Market,Monthly,4930,29,0,5,7,0
+COMP_0026,Alpha Logistics 26,SMB,Annual,1352,24,5,3,7,0
+COMP_0027,Global Tech Solutions 27,Enterprise,Monthly,12927,8,13,0,9,0
+COMP_0028,Apex Industries 28,Mid-Market,Monthly,1773,8,53,11,5,1
+COMP_0029,Alpha Logistics 29,Mid-Market,Annual,2184,1,51,8,4,1
+COMP_0030,Global Tech Solutions 30,Enterprise,Monthly,14135,18,7,5,6,0
+COMP_0031,Apex Industries 31,Mid-Market,Annual,2360,11,44,11,3,1
+COMP_0032,Alpha Logistics 32,Enterprise,Annual,6449,21,5,3,9,0
+COMP_0033,Global Tech Solutions 33,Enterprise,Annual,7539,14,8,1,8,0
+COMP_0034,Apex Industries 34,SMB,Annual,882,11,71,14,6,1
+COMP_0035,Alpha Logistics 35,SMB,Annual,518,10,2,1,6,0
+COMP_0036,Global Tech Solutions 36,SMB,Monthly,1182,4,82,6,5,1
+COMP_0037,Apex Industries 37,Mid-Market,Annual,4508,18,5,9,6,0
+COMP_0038,Alpha Logistics 38,Enterprise,Monthly,7361,26,3,0,8,0
+COMP_0039,Global Tech Solutions 39,Mid-Market,Annual,3292,3,84,10,4,1
+COMP_0040,Apex Industries 40,Mid-Market,Annual,4629,25,0,0,9,0
+COMP_0041,Alpha Logistics 41,Enterprise,Annual,6753,16,48,11,4,1
+COMP_0042,Global Tech Solutions 42,Mid-Market,Monthly,3400,13,72,3,4,1
+COMP_0043,Apex Industries 43,Enterprise,Annual,6938,24,13,4,8,0
+COMP_0044,Alpha Logistics 44,SMB,Monthly,710,12,0,6,8,0
+COMP_0045,Global Tech Solutions 45,Mid-Market,Monthly,1814,23,10,2,6,0
+COMP_0046,Apex Industries 46,Mid-Market,Monthly,2564,13,9,8,7,0
+COMP_0047,Alpha Logistics 47,Mid-Market,Annual,1604,20,2,7,9,0
+COMP_0048,Global Tech Solutions 48,Mid-Market,Annual,3424,19,3,2,10,0
+COMP_0049,Apex Industries 49,Mid-Market,Monthly,3413,23,1,4,6,0
+COMP_0050,Alpha Logistics 50,Enterprise,Annual,12875,21,12,6,6,0
+COMP_0051,Global Tech Solutions 51,SMB,Monthly,1039,16,45,7,2,1
+COMP_0052,Apex Industries 52,SMB,Annual,1208,2,81,9,5,1
+COMP_0053,Alpha Logistics 53,SMB,Monthly,690,19,10,2,6,0
+COMP_0054,Global Tech Solutions 54,SMB,Monthly,814,19,13,8,5,0
+COMP_0055,Apex Industries 55,Mid-Market,Monthly,3272,1,68,12,7,1
+COMP_0056,Alpha Logistics 56,SMB,Annual,1062,16,0,8,10,0
+COMP_0057,Global Tech Solutions 57,Enterprise,Monthly,5572,10,3,6,9,0
+COMP_0058,Apex Industries 58,Enterprise,Annual,12521,7,83,13,5,1
+COMP_0059,Alpha Logistics 59,Enterprise,Annual,11171,15,6,1,5,0
+COMP_0060,Global Tech Solutions 60,Mid-Market,Monthly,4827,14,9,6,8,0
+COMP_0061,Apex Industries 61,Mid-Market,Monthly,2150,14,50,9,5,1
+COMP_0062,Alpha Logistics 62,Mid-Market,Monthly,4371,12,53,10,5,1
+COMP_0063,Global Tech Solutions 63,SMB,Monthly,669,16,5,8,7,0
+COMP_0064,Apex Industries 64,Mid-Market,Annual,2160,19,10,2,7,0
+COMP_0065,Alpha Logistics 65,Mid-Market,Annual,3646,20,8,3,7,0
+COMP_0066,Global Tech Solutions 66,Mid-Market,Monthly,4135,17,13,0,7,0
+COMP_0067,Apex Industries 67,Enterprise,Annual,6537,9,81,10,3,1
+COMP_0068,Alpha Logistics 68,SMB,Annual,1214,25,1,3,7,0
+COMP_0069,Global Tech Solutions 69,Enterprise,Annual,11985,1,59,3,3,1
+COMP_0070,Apex Industries 70,SMB,Annual,1406,16,4,1,6,0
+COMP_0071,Alpha Logistics 71,SMB,Annual,688,14,0,2,9,0
+COMP_0072,Global Tech Solutions 72,Enterprise,Annual,13535,23,7,8,6,0
+COMP_0073,Apex Industries 73,Enterprise,Annual,13174,11,7,7,6,0
+COMP_0074,Alpha Logistics 74,SMB,Annual,1066,23,5,6,7,0
+COMP_0075,Global Tech Solutions 75,SMB,Monthly,1193,18,11,3,6,0
+COMP_0076,Apex Industries 76,SMB,Annual,1221,13,4,0,8,0
+COMP_0077,Alpha Logistics 77,SMB,Annual,1387,23,7,7,7,0
+COMP_0078,Global Tech Solutions 78,Enterprise,Monthly,6727,22,2,3,5,0
+COMP_0079,Apex Industries 79,Mid-Market,Annual,3679,2,83,8,4,1
+COMP_0080,Alpha Logistics 80,Enterprise,Monthly,10055,15,1,8,6,0
+COMP_0081,Global Tech Solutions 81,SMB,Monthly,1439,21,4,9,8,0
+COMP_0082,Apex Industries 82,Mid-Market,Annual,1583,20,44,9,3,1
+COMP_0083,Alpha Logistics 83,Mid-Market,Annual,2922,5,44,8,3,1
+COMP_0084,Global Tech Solutions 84,Enterprise,Monthly,10774,9,14,8,5,0
+COMP_0085,Apex Industries 85,Mid-Market,Monthly,4175,23,5,1,10,0
+COMP_0086,Alpha Logistics 86,Mid-Market,Annual,4680,3,48,7,2,1
+COMP_0087,Global Tech Solutions 87,SMB,Monthly,1356,7,81,8,5,1
+COMP_0088,Apex Industries 88,Mid-Market,Annual,4100,8,71,11,5,1
+COMP_0089,Alpha Logistics 89,SMB,Monthly,957,27,10,4,10,0
+COMP_0090,Global Tech Solutions 90,Mid-Market,Annual,4718,26,6,8,9,0
+COMP_0091,Apex Industries 91,Enterprise,Monthly,8867,22,0,8,7,0
+COMP_0092,Alpha Logistics 92,SMB,Monthly,1332,19,0,1,9,0
+COMP_0093,Global Tech Solutions 93,SMB,Monthly,563,11,11,8,8,0
+COMP_0094,Apex Industries 94,Mid-Market,Annual,4471,20,42,8,4,1
+COMP_0095,Alpha Logistics 95,SMB,Annual,759,27,9,3,8,0
+COMP_0096,Global Tech Solutions 96,Mid-Market,Annual,4383,13,6,0,10,0
+COMP_0097,Apex Industries 97,Mid-Market,Annual,3413,10,13,0,10,0
+COMP_0098,Alpha Logistics 98,Mid-Market,Annual,1770,9,6,0,10,0
+COMP_0099,Global Tech Solutions 99,Enterprise,Monthly,6577,25,0,8,9,0
+COMP_0100,Apex Industries 100,Enterprise,Annual,14203,18,42,10,7,1
+COMP_0101,Alpha Logistics 101,Enterprise,Annual,7274,13,3,4,9,0
+COMP_0102,Global Tech Solutions 102,Mid-Market,Monthly,2890,12,4,4,9,0
+COMP_0103,Apex Industries 103,Mid-Market,Monthly,4851,11,52,13,3,1
+COMP_0104,Alpha Logistics 104,Mid-Market,Monthly,4854,27,3,2,6,0
+COMP_0105,Global Tech Solutions 105,SMB,Monthly,592,9,7,2,9,0
+COMP_0106,Apex Industries 106,Mid-Market,Annual,3482,7,74,12,4,1
+COMP_0107,Alpha Logistics 107,Mid-Market,Annual,3736,18,8,8,7,0
+COMP_0108,Global Tech Solutions 108,SMB,Monthly,933,11,6,5,5,0
+COMP_0109,Apex Industries 109,Mid-Market,Monthly,2493,20,41,5,1,1
+COMP_0110,Alpha Logistics 110,Enterprise,Annual,13087,27,9,0,9,0
+COMP_0111,Global Tech Solutions 111,Mid-Market,Monthly,4083,24,0,1,5,0
+COMP_0112,Apex Industries 112,Enterprise,Annual,5475,10,12,0,6,0
+COMP_0113,Alpha Logistics 113,SMB,Annual,874,1,83,13,3,1
+COMP_0114,Global Tech Solutions 114,SMB,Annual,558,14,6,9,8,0
+COMP_0115,Apex Industries 115,Mid-Market,Annual,4018,28,0,8,9,0
+COMP_0116,Alpha Logistics 116,SMB,Annual,706,26,6,9,7,0
+COMP_0117,Global Tech Solutions 117,SMB,Annual,1279,13,9,7,6,0
+COMP_0118,Apex Industries 118,Enterprise,Monthly,9654,6,44,11,4,1
+COMP_0119,Alpha Logistics 119,SMB,Annual,617,27,10,2,5,0
+COMP_0120,Global Tech Solutions 120,Mid-Market,Annual,4424,22,8,7,10,0
+COMP_0121,Apex Industries 121,SMB,Monthly,721,21,11,1,8,0
+COMP_0122,Alpha Logistics 122,SMB,Monthly,665,28,2,1,6,0
+COMP_0123,Global Tech Solutions 123,Mid-Market,Monthly,1753,15,14,9,8,0
+COMP_0124,Apex Industries 124,Enterprise,Monthly,8525,1,73,5,6,1
+COMP_0125,Alpha Logistics 125,Mid-Market,Monthly,2180,26,3,6,10,0
+COMP_0126,Global Tech Solutions 126,Mid-Market,Annual,2324,13,69,6,3,1
+COMP_0127,Apex Industries 127,SMB,Annual,593,4,46,13,4,1
+COMP_0128,Alpha Logistics 128,SMB,Annual,512,26,12,6,5,0
+COMP_0129,Global Tech Solutions 129,Enterprise,Annual,5282,18,6,3,6,0
+COMP_0130,Apex Industries 130,Mid-Market,Annual,2880,3,52,10,1,1
+COMP_0131,Alpha Logistics 131,Mid-Market,Monthly,3173,11,9,9,8,0
+COMP_0132,Global Tech Solutions 132,Mid-Market,Annual,4227,8,65,4,6,1
+COMP_0133,Apex Industries 133,Enterprise,Annual,8200,9,6,3,7,0
+COMP_0134,Alpha Logistics 134,Mid-Market,Annual,3138,20,7,0,7,0
+COMP_0135,Global Tech Solutions 135,SMB,Monthly,1303,19,0,0,5,0
+COMP_0136,Apex Industries 136,Mid-Market,Annual,4656,15,11,9,9,0
+COMP_0137,Alpha Logistics 137,Mid-Market,Monthly,4888,8,51,5,6,1
+COMP_0138,Global Tech Solutions 138,SMB,Annual,1086,14,6,6,10,0
+COMP_0139,Apex Industries 139,Mid-Market,Annual,3038,11,10,6,7,0
+COMP_0140,Alpha Logistics 140,SMB,Annual,1375,18,50,7,1,1
+COMP_0141,Global Tech Solutions 141,SMB,Monthly,1435,16,12,1,5,0
+COMP_0142,Apex Industries 142,Mid-Market,Annual,1841,9,13,2,5,0
+COMP_0143,Alpha Logistics 143,Mid-Market,Monthly,3338,15,65,11,4,1
+COMP_0144,Global Tech Solutions 144,Mid-Market,Annual,3487,8,14,7,10,0
+COMP_0145,Apex Industries 145,Mid-Market,Annual,2343,28,1,5,9,0
+COMP_0146,Alpha Logistics 146,Enterprise,Monthly,12183,17,6,9,9,0
+COMP_0147,Global Tech Solutions 147,Mid-Market,Monthly,3034,8,14,8,8,0
+COMP_0148,Apex Industries 148,Mid-Market,Monthly,1919,9,8,8,6,0
+COMP_0149,Alpha Logistics 149,Enterprise,Monthly,10108,24,10,3,8,0
+COMP_0150,Global Tech Solutions 150,Mid-Market,Monthly,4740,24,1,0,10,0
+COMP_0151,Apex Industries 151,SMB,Monthly,1139,23,6,0,5,0
+COMP_0152,Alpha Logistics 152,Mid-Market,Monthly,3432,22,3,9,8,0
+COMP_0153,Global Tech Solutions 153,Enterprise,Monthly,12329,14,10,4,5,0
+COMP_0154,Apex Industries 154,Mid-Market,Monthly,3349,17,12,1,10,0
+COMP_0155,Alpha Logistics 155,SMB,Monthly,643,1,48,8,6,1
+COMP_0156,Global Tech Solutions 156,Mid-Market,Monthly,4249,17,12,6,7,0
+COMP_0157,Apex Industries 157,Mid-Market,Annual,2368,11,6,0,5,0
+COMP_0158,Alpha Logistics 158,SMB,Monthly,1246,13,12,5,9,0
+COMP_0159,Global Tech Solutions 159,Mid-Market,Monthly,2635,23,4,7,8,0
+COMP_0160,Apex Industries 160,SMB,Annual,1475,27,0,4,10,0
+COMP_0161,Alpha Logistics 161,Mid-Market,Monthly,1705,20,4,6,5,0
+COMP_0162,Global Tech Solutions 162,Mid-Market,Annual,4756,23,11,9,6,0
+COMP_0163,Apex Industries 163,Mid-Market,Annual,4953,7,11,5,7,0
+COMP_0164,Alpha Logistics 164,Mid-Market,Monthly,1995,8,58,9,2,1
+COMP_0165,Global Tech Solutions 165,Enterprise,Annual,12833,8,6,6,10,0
+COMP_0166,Apex Industries 166,SMB,Monthly,654,23,5,9,6,0
+COMP_0167,Alpha Logistics 167,Mid-Market,Monthly,3409,3,79,12,1,1
+COMP_0168,Global Tech Solutions 168,Enterprise,Annual,5264,13,12,9,7,0
+COMP_0169,Apex Industries 169,Enterprise,Annual,14587,10,4,9,7,0
+COMP_0170,Alpha Logistics 170,Mid-Market,Annual,1712,18,1,6,7,0
+COMP_0171,Global Tech Solutions 171,Mid-Market,Monthly,1809,11,8,4,7,0
+COMP_0172,Apex Industries 172,Enterprise,Monthly,10569,18,13,6,6,0
+COMP_0173,Alpha Logistics 173,Mid-Market,Monthly,3491,26,10,2,9,0
+COMP_0174,Global Tech Solutions 174,Mid-Market,Annual,4300,18,7,1,9,0
+COMP_0175,Apex Industries 175,Mid-Market,Monthly,1771,16,5,4,7,0
+COMP_0176,Alpha Logistics 176,Enterprise,Annual,5587,24,12,3,8,0
+COMP_0177,Global Tech Solutions 177,Mid-Market,Monthly,4485,8,58,8,1,1
+COMP_0178,Apex Industries 178,Mid-Market,Annual,4773,18,6,7,10,0
+COMP_0179,Alpha Logistics 179,SMB,Monthly,1250,20,8,3,8,0
+COMP_0180,Global Tech Solutions 180,Enterprise,Annual,11299,10,6,8,10,0
+COMP_0181,Apex Industries 181,Mid-Market,Monthly,3709,20,2,6,8,0
+COMP_0182,Alpha Logistics 182,Enterprise,Annual,14433,1,62,12,4,1
+COMP_0183,Global Tech Solutions 183,SMB,Monthly,763,17,10,6,9,0
+COMP_0184,Apex Industries 184,SMB,Monthly,706,23,12,7,5,0
+COMP_0185,Alpha Logistics 185,Mid-Market,Annual,2476,9,10,5,8,0
+COMP_0186,Global Tech Solutions 186,Mid-Market,Monthly,1509,24,6,7,7,0
+COMP_0187,Apex Industries 187,SMB,Monthly,1233,24,1,2,10,0
+COMP_0188,Alpha Logistics 188,Mid-Market,Annual,4052,10,2,9,9,0
+COMP_0189,Global Tech Solutions 189,Mid-Market,Annual,4332,28,3,9,10,0
+COMP_0190,Apex Industries 190,Mid-Market,Monthly,3083,13,9,0,7,0
+COMP_0191,Alpha Logistics 191,Enterprise,Annual,7326,18,5,5,7,0
+COMP_0192,Global Tech Solutions 192,SMB,Annual,808,6,65,6,3,1
+COMP_0193,Apex Industries 193,SMB,Annual,1130,15,8,8,7,0
+COMP_0194,Alpha Logistics 194,Mid-Market,Monthly,3158,9,4,1,5,0
+COMP_0195,Global Tech Solutions 195,Mid-Market,Annual,4464,19,12,1,7,0
+COMP_0196,Apex Industries 196,Mid-Market,Monthly,4416,15,11,6,8,0
+COMP_0197,Alpha Logistics 197,SMB,Monthly,563,16,13,1,10,0
+COMP_0198,Global Tech Solutions 198,SMB,Monthly,1309,9,72,13,2,1
+COMP_0199,Apex Industries 199,SMB,Monthly,849,12,8,7,9,0
+COMP_0200,Alpha Logistics 200,SMB,Annual,1424,12,62,9,4,1
+COMP_0201,Global Tech Solutions 201,Mid-Market,Monthly,3252,22,0,6,9,0
+COMP_0202,Apex Industries 202,Enterprise,Annual,9578,26,14,6,10,0
+COMP_0203,Alpha Logistics 203,Enterprise,Annual,14127,27,0,5,6,0
+COMP_0204,Global Tech Solutions 204,SMB,Annual,597,19,2,9,9,0
+COMP_0205,Apex Industries 205,Mid-Market,Annual,2394,17,5,8,9,0
+COMP_0206,Alpha Logistics 206,Enterprise,Monthly,6958,14,55,14,1,1
+COMP_0207,Global Tech Solutions 207,Enterprise,Monthly,11344,1,52,12,6,1
+COMP_0208,Apex Industries 208,Mid-Market,Annual,1603,1,78,13,6,1
+COMP_0209,Alpha Logistics 209,Enterprise,Annual,11144,6,72,14,4,1
+COMP_0210,Global Tech Solutions 210,Enterprise,Monthly,10063,17,0,2,10,0
+COMP_0211,Apex Industries 211,Mid-Market,Annual,3414,18,0,2,9,0
+COMP_0212,Alpha Logistics 212,Mid-Market,Annual,4769,18,12,0,9,0
+COMP_0213,Global Tech Solutions 213,Mid-Market,Annual,4572,17,4,4,6,0
+COMP_0214,Apex Industries 214,Mid-Market,Monthly,2506,18,3,3,8,0
+COMP_0215,Alpha Logistics 215,SMB,Monthly,1405,11,0,1,10,0
+COMP_0216,Global Tech Solutions 216,Mid-Market,Annual,2901,24,3,8,7,0
+COMP_0217,Apex Industries 217,Mid-Market,Annual,1666,28,2,2,5,0
+COMP_0218,Alpha Logistics 218,SMB,Monthly,1282,15,1,7,8,0
+COMP_0219,Global Tech Solutions 219,Mid-Market,Monthly,3161,9,8,5,7,0
+COMP_0220,Apex Industries 220,SMB,Annual,583,7,13,4,8,0
+COMP_0221,Alpha Logistics 221,Mid-Market,Monthly,4989,25,14,0,7,0
+COMP_0222,Global Tech Solutions 222,Mid-Market,Annual,2262,11,10,3,7,0
+COMP_0223,Apex Industries 223,Enterprise,Annual,5948,11,0,2,8,0
+COMP_0224,Alpha Logistics 224,Mid-Market,Monthly,4024,21,6,0,6,0
+COMP_0225,Global Tech Solutions 225,Mid-Market,Annual,3620,8,13,4,8,0
+COMP_0226,Apex Industries 226,Mid-Market,Monthly,2664,21,12,5,8,0
+COMP_0227,Alpha Logistics 227,SMB,Annual,735,20,3,1,7,0
+COMP_0228,Global Tech Solutions 228,Mid-Market,Annual,1761,13,4,2,5,0
+COMP_0229,Apex Industries 229,SMB,Monthly,1418,27,9,5,7,0
+COMP_0230,Alpha Logistics 230,Mid-Market,Annual,2831,15,4,3,9,0
+COMP_0231,Global Tech Solutions 231,SMB,Monthly,1406,19,0,8,8,0
+COMP_0232,Apex Industries 232,Mid-Market,Annual,3038,22,5,4,10,0
+COMP_0233,Alpha Logistics 233,Mid-Market,Annual,4908,20,12,3,8,0
+COMP_0234,Global Tech Solutions 234,Mid-Market,Annual,2060,3,53,6,2,1
+COMP_0235,Apex Industries 235,Enterprise,Monthly,11362,26,1,5,10,0
+COMP_0236,Alpha Logistics 236,SMB,Annual,1361,10,62,13,2,1
+COMP_0237,Global Tech Solutions 237,Mid-Market,Monthly,1674,10,5,1,6,0
+COMP_0238,Apex Industries 238,Enterprise,Annual,8674,20,4,6,8,0
+COMP_0239,Alpha Logistics 239,Mid-Market,Monthly,3730,14,3,2,7,0
+COMP_0240,Global Tech Solutions 240,Enterprise,Annual,11701,12,3,8,7,0
+COMP_0241,Apex Industries 241,SMB,Monthly,1039,21,5,4,9,0
+COMP_0242,Alpha Logistics 242,SMB,Monthly,548,12,3,7,9,0
+COMP_0243,Global Tech Solutions 243,SMB,Monthly,919,22,4,5,5,0
+COMP_0244,Apex Industries 244,Mid-Market,Monthly,4671,22,12,9,9,0
+COMP_0245,Alpha Logistics 245,Enterprise,Monthly,14031,12,5,7,10,0
+COMP_0246,Global Tech Solutions 246,SMB,Monthly,1491,9,4,2,7,0
+COMP_0247,Apex Industries 247,Mid-Market,Annual,2651,20,6,2,9,0
+COMP_0248,Alpha Logistics 248,SMB,Annual,600,11,8,4,5,0
+COMP_0249,Global Tech Solutions 249,SMB,Monthly,1293,27,9,9,8,0
+COMP_0250,Apex Industries 250,SMB,Monthly,585,12,73,7,6,1
+COMP_0251,Alpha Logistics 251,Mid-Market,Monthly,1542,1,74,12,6,1
+COMP_0252,Global Tech Solutions 252,Mid-Market,Annual,3407,11,3,9,7,0
+COMP_0253,Apex Industries 253,SMB,Annual,837,22,0,7,8,0
+COMP_0254,Alpha Logistics 254,Mid-Market,Annual,4035,8,81,5,2,1
+COMP_0255,Global Tech Solutions 255,Enterprise,Monthly,9757,12,7,3,8,0
+COMP_0256,Apex Industries 256,Mid-Market,Annual,4373,12,3,9,10,0
+COMP_0257,Alpha Logistics 257,SMB,Annual,1355,8,42,5,3,1
+COMP_0258,Global Tech Solutions 258,Mid-Market,Annual,2793,27,4,3,9,0
+COMP_0259,Apex Industries 259,Mid-Market,Annual,2173,20,13,3,9,0
+COMP_0260,Alpha Logistics 260,Enterprise,Annual,7946,13,13,9,5,0
+COMP_0261,Global Tech Solutions 261,Mid-Market,Annual,2258,21,7,8,8,0
+COMP_0262,Apex Industries 262,SMB,Monthly,1141,6,44,7,1,1
+COMP_0263,Alpha Logistics 263,Enterprise,Annual,12880,18,12,1,6,0
+COMP_0264,Global Tech Solutions 264,Mid-Market,Annual,4886,22,11,8,9,0
+COMP_0265,Apex Industries 265,SMB,Annual,510,24,7,8,8,0
+COMP_0266,Alpha Logistics 266,SMB,Annual,1487,20,7,0,10,0
+COMP_0267,Global Tech Solutions 267,Mid-Market,Annual,4436,22,2,5,5,0
+COMP_0268,Apex Industries 268,SMB,Annual,595,14,8,9,10,0
+COMP_0269,Alpha Logistics 269,Mid-Market,Monthly,2691,9,66,12,7,1
+COMP_0270,Global Tech Solutions 270,Mid-Market,Annual,3886,24,0,2,10,0
+COMP_0271,Apex Industries 271,SMB,Monthly,691,20,1,8,5,0
+COMP_0272,Alpha Logistics 272,SMB,Monthly,985,23,14,1,6,0
+COMP_0273,Global Tech Solutions 273,SMB,Monthly,765,17,5,5,5,0
+COMP_0274,Apex Industries 274,SMB,Annual,923,13,52,6,2,1
+COMP_0275,Alpha Logistics 275,Mid-Market,Annual,1889,19,9,6,9,0
+COMP_0276,Global Tech Solutions 276,Mid-Market,Annual,2499,2,41,7,1,1
+COMP_0277,Apex Industries 277,SMB,Annual,1419,13,5,6,5,0
+COMP_0278,Alpha Logistics 278,Mid-Market,Monthly,4811,19,13,3,6,0
+COMP_0279,Global Tech Solutions 279,SMB,Annual,1439,29,0,8,7,0
+COMP_0280,Apex Industries 280,SMB,Annual,611,15,10,4,5,0
+COMP_0281,Alpha Logistics 281,SMB,Monthly,1327,20,12,2,9,0
+COMP_0282,Global Tech Solutions 282,Mid-Market,Monthly,4263,11,61,12,5,1
+COMP_0283,Apex Industries 283,Mid-Market,Annual,2390,19,4,5,5,0
+COMP_0284,Alpha Logistics 284,Enterprise,Annual,10717,1,50,6,7,1
+COMP_0285,Global Tech Solutions 285,Mid-Market,Annual,4660,9,12,2,10,0
+COMP_0286,Apex Industries 286,Enterprise,Annual,10374,24,10,7,7,0
+COMP_0287,Alpha Logistics 287,Mid-Market,Annual,1951,26,8,9,9,0
+COMP_0288,Global Tech Solutions 288,Mid-Market,Annual,3975,20,13,6,10,0
+COMP_0289,Apex Industries 289,Mid-Market,Annual,4722,15,7,9,9,0
+COMP_0290,Alpha Logistics 290,Mid-Market,Annual,3037,21,2,5,7,0
+COMP_0291,Global Tech Solutions 291,Enterprise,Annual,7479,26,14,0,7,0
+COMP_0292,Apex Industries 292,Enterprise,Annual,14885,1,55,11,6,1
+COMP_0293,Alpha Logistics 293,SMB,Annual,680,11,14,2,5,0
+COMP_0294,Global Tech Solutions 294,Mid-Market,Monthly,1812,3,71,7,4,1
+COMP_0295,Apex Industries 295,Enterprise,Monthly,14777,6,41,9,3,1
+COMP_0296,Alpha Logistics 296,Mid-Market,Annual,4066,10,2,6,8,0
+COMP_0297,Global Tech Solutions 297,SMB,Annual,1289,19,14,2,8,0
+COMP_0298,Apex Industries 298,Mid-Market,Annual,1874,11,13,3,9,0
+COMP_0299,Alpha Logistics 299,Mid-Market,Monthly,1950,14,11,9,7,0
+COMP_0300,Global Tech Solutions 300,Enterprise,Monthly,12851,7,11,6,9,0
+COMP_0301,Apex Industries 301,Enterprise,Annual,12156,13,79,10,5,1
+COMP_0302,Alpha Logistics 302,Mid-Market,Monthly,4750,18,12,1,6,0
+COMP_0303,Global Tech Solutions 303,Mid-Market,Annual,2733,18,10,8,10,0
+COMP_0304,Apex Industries 304,Mid-Market,Annual,1999,16,0,6,5,0
+COMP_0305,Alpha Logistics 305,SMB,Monthly,1412,22,7,7,6,0
+COMP_0306,Global Tech Solutions 306,SMB,Monthly,898,20,0,5,9,0
+COMP_0307,Apex Industries 307,Mid-Market,Monthly,1612,24,4,5,9,0
+COMP_0308,Alpha Logistics 308,Mid-Market,Monthly,2535,10,8,8,10,0
+COMP_0309,Global Tech Solutions 309,SMB,Annual,1474,27,6,3,9,0
+COMP_0310,Apex Industries 310,Mid-Market,Monthly,3878,22,3,4,9,0
+COMP_0311,Alpha Logistics 311,Mid-Market,Annual,3424,10,10,8,8,0
+COMP_0312,Global Tech Solutions 312,Enterprise,Monthly,11581,8,8,0,5,0
+COMP_0313,Apex Industries 313,Enterprise,Annual,11317,22,8,3,8,0
+COMP_0314,Alpha Logistics 314,SMB,Monthly,1348,9,1,6,9,0
+COMP_0315,Global Tech Solutions 315,SMB,Annual,531,18,40,11,2,1
+COMP_0316,Apex Industries 316,Mid-Market,Monthly,4668,9,9,9,8,0
+COMP_0317,Alpha Logistics 317,Mid-Market,Annual,2016,15,66,10,5,1
+COMP_0318,Global Tech Solutions 318,Enterprise,Monthly,14765,12,11,7,9,0
+COMP_0319,Apex Industries 319,Enterprise,Annual,8740,16,5,8,5,0
+COMP_0320,Alpha Logistics 320,Mid-Market,Annual,4393,8,83,14,7,1
+COMP_0321,Global Tech Solutions 321,Mid-Market,Annual,4640,26,7,3,6,0
+COMP_0322,Apex Industries 322,SMB,Annual,581,1,67,5,5,1
+COMP_0323,Alpha Logistics 323,Mid-Market,Monthly,2387,10,10,7,8,0
+COMP_0324,Global Tech Solutions 324,Mid-Market,Annual,4630,10,6,1,8,0
+COMP_0325,Apex Industries 325,SMB,Monthly,700,1,79,6,5,1
+COMP_0326,Alpha Logistics 326,SMB,Annual,946,19,10,6,5,0
+COMP_0327,Global Tech Solutions 327,Mid-Market,Annual,1549,19,9,9,9,0
+COMP_0328,Apex Industries 328,Mid-Market,Monthly,1518,27,8,8,9,0
+COMP_0329,Alpha Logistics 329,Mid-Market,Monthly,2225,11,51,13,6,1
+COMP_0330,Global Tech Solutions 330,Mid-Market,Annual,3744,20,41,5,4,1
+COMP_0331,Apex Industries 331,Mid-Market,Annual,2973,17,5,5,5,0
+COMP_0332,Alpha Logistics 332,SMB,Monthly,826,3,62,12,5,1
+COMP_0333,Global Tech Solutions 333,Enterprise,Annual,7261,12,5,9,6,0
+COMP_0334,Apex Industries 334,Enterprise,Monthly,8736,27,1,8,8,0
+COMP_0335,Alpha Logistics 335,Enterprise,Monthly,11716,27,5,1,9,0
+COMP_0336,Global Tech Solutions 336,Enterprise,Monthly,9875,13,8,7,5,0
+COMP_0337,Apex Industries 337,SMB,Annual,1411,20,7,6,5,0
+COMP_0338,Alpha Logistics 338,SMB,Monthly,938,18,8,3,5,0
+COMP_0339,Global Tech Solutions 339,Mid-Market,Annual,3049,19,12,1,7,0
+COMP_0340,Apex Industries 340,Enterprise,Annual,8451,19,14,7,8,0
+COMP_0341,Alpha Logistics 341,Mid-Market,Annual,4974,27,9,4,7,0
+COMP_0342,Global Tech Solutions 342,Mid-Market,Annual,1627,22,7,5,10,0
+COMP_0343,Apex Industries 343,Enterprise,Monthly,7800,21,2,6,6,0
+COMP_0344,Alpha Logistics 344,Mid-Market,Monthly,2259,5,72,15,5,1
+COMP_0345,Global Tech Solutions 345,Mid-Market,Monthly,3951,12,78,6,6,1
+COMP_0346,Apex Industries 346,Mid-Market,Annual,4600,14,12,7,7,0
+COMP_0347,Alpha Logistics 347,Mid-Market,Annual,3315,13,76,9,2,1
+COMP_0348,Global Tech Solutions 348,Enterprise,Annual,10808,16,5,8,10,0
+COMP_0349,Apex Industries 349,Mid-Market,Monthly,4378,18,2,0,9,0
+COMP_0350,Alpha Logistics 350,Mid-Market,Annual,4261,15,50,4,1,1
+COMP_0351,Global Tech Solutions 351,Mid-Market,Monthly,1860,28,0,5,9,0
+COMP_0352,Apex Industries 352,SMB,Annual,1088,11,41,12,5,1
+COMP_0353,Alpha Logistics 353,Mid-Market,Annual,2915,19,13,0,10,0
+COMP_0354,Global Tech Solutions 354,Enterprise,Monthly,14405,2,80,6,6,1
+COMP_0355,Apex Industries 355,Enterprise,Annual,6159,27,9,7,5,0
+COMP_0356,Alpha Logistics 356,Mid-Market,Monthly,3192,25,11,9,9,0
+COMP_0357,Global Tech Solutions 357,Enterprise,Monthly,9987,24,5,4,7,0
+COMP_0358,Apex Industries 358,Mid-Market,Annual,3564,14,10,8,6,0
+COMP_0359,Alpha Logistics 359,SMB,Annual,1050,25,11,5,7,0
+COMP_0360,Global Tech Solutions 360,Mid-Market,Annual,2017,9,60,4,3,1
+COMP_0361,Apex Industries 361,Mid-Market,Monthly,2848,23,1,5,9,0
+COMP_0362,Alpha Logistics 362,Mid-Market,Annual,2935,21,6,5,8,0
+COMP_0363,Global Tech Solutions 363,Mid-Market,Monthly,2841,18,6,5,9,0
+COMP_0364,Apex Industries 364,Mid-Market,Monthly,2180,17,10,7,5,0
+COMP_0365,Alpha Logistics 365,SMB,Monthly,985,8,59,9,6,1
+COMP_0366,Global Tech Solutions 366,Mid-Market,Annual,4653,14,3,4,6,0
+COMP_0367,Apex Industries 367,SMB,Monthly,921,8,14,1,7,0
+COMP_0368,Alpha Logistics 368,SMB,Monthly,619,20,0,3,8,0
+COMP_0369,Global Tech Solutions 369,Enterprise,Annual,5855,25,12,9,9,0
+COMP_0370,Apex Industries 370,Enterprise,Annual,7866,1,71,9,6,1
+COMP_0371,Alpha Logistics 371,Enterprise,Monthly,5182,21,8,9,7,0
+COMP_0372,Global Tech Solutions 372,Enterprise,Annual,8112,27,9,3,8,0
+COMP_0373,Apex Industries 373,Enterprise,Monthly,10670,1,80,5,6,1
+COMP_0374,Alpha Logistics 374,Mid-Market,Annual,2277,17,42,11,6,1
+COMP_0375,Global Tech Solutions 375,Enterprise,Annual,10823,17,8,9,9,0
+COMP_0376,Apex Industries 376,Mid-Market,Monthly,4916,7,14,9,10,0
+COMP_0377,Alpha Logistics 377,SMB,Annual,1237,10,6,1,6,0
+COMP_0378,Global Tech Solutions 378,Enterprise,Annual,6356,14,12,0,6,0
+COMP_0379,Apex Industries 379,SMB,Annual,905,5,58,9,1,1
+COMP_0380,Alpha Logistics 380,Mid-Market,Annual,3159,27,9,0,7,0
+COMP_0381,Global Tech Solutions 381,Enterprise,Annual,13210,21,11,0,8,0
+COMP_0382,Apex Industries 382,Mid-Market,Annual,3713,15,1,0,9,0
+COMP_0383,Alpha Logistics 383,Mid-Market,Monthly,1521,19,5,5,9,0
+COMP_0384,Global Tech Solutions 384,SMB,Annual,571,13,14,8,5,0
+COMP_0385,Apex Industries 385,SMB,Monthly,1329,12,2,9,9,0
+COMP_0386,Alpha Logistics 386,SMB,Annual,684,19,10,0,7,0
+COMP_0387,Global Tech Solutions 387,Mid-Market,Monthly,1718,12,14,4,5,0
+COMP_0388,Apex Industries 388,Enterprise,Annual,5987,22,5,8,7,0
+COMP_0389,Alpha Logistics 389,SMB,Monthly,1043,20,2,8,5,0
+COMP_0390,Global Tech Solutions 390,SMB,Annual,1110,18,7,0,9,0
+COMP_0391,Apex Industries 391,SMB,Annual,1405,25,14,7,5,0
+COMP_0392,Alpha Logistics 392,Mid-Market,Annual,4100,12,10,0,6,0
+COMP_0393,Global Tech Solutions 393,Mid-Market,Annual,2449,20,14,7,8,0
+COMP_0394,Apex Industries 394,SMB,Annual,1198,22,12,0,9,0
+COMP_0395,Alpha Logistics 395,Mid-Market,Annual,4679,21,3,4,10,0
+COMP_0396,Global Tech Solutions 396,SMB,Monthly,676,14,72,10,3,1
+COMP_0397,Apex Industries 397,SMB,Annual,1326,3,47,10,4,1
+COMP_0398,Alpha Logistics 398,Mid-Market,Annual,3914,19,5,8,8,0
+COMP_0399,Global Tech Solutions 399,SMB,Monthly,848,23,14,0,6,0
+COMP_0400,Apex Industries 400,SMB,Monthly,754,5,55,12,4,1
+COMP_0401,Alpha Logistics 401,Enterprise,Annual,10443,22,1,0,5,0
+COMP_0402,Global Tech Solutions 402,SMB,Annual,1201,19,1,9,8,0
+COMP_0403,Apex Industries 403,Mid-Market,Annual,2657,16,6,9,9,0
+COMP_0404,Alpha Logistics 404,SMB,Monthly,844,5,81,6,5,1
+COMP_0405,Global Tech Solutions 405,Mid-Market,Monthly,2806,26,1,0,10,0
+COMP_0406,Apex Industries 406,SMB,Annual,1436,19,1,2,7,0
+COMP_0407,Alpha Logistics 407,Mid-Market,Monthly,1980,23,3,1,8,0
+COMP_0408,Global Tech Solutions 408,Enterprise,Monthly,8808,15,63,6,5,1
+COMP_0409,Apex Industries 409,SMB,Annual,1224,8,7,8,8,0
+COMP_0410,Alpha Logistics 410,Enterprise,Monthly,12922,12,1,7,10,0
+COMP_0411,Global Tech Solutions 411,Mid-Market,Annual,2244,21,7,0,8,0
+COMP_0412,Apex Industries 412,SMB,Annual,986,22,3,3,9,0
+COMP_0413,Alpha Logistics 413,SMB,Annual,882,11,1,0,8,0
+COMP_0414,Global Tech Solutions 414,Mid-Market,Annual,2582,24,10,0,9,0
+COMP_0415,Apex Industries 415,Mid-Market,Annual,4055,1,54,8,4,1
+COMP_0416,Alpha Logistics 416,Mid-Market,Monthly,3805,23,6,1,7,0
+COMP_0417,Global Tech Solutions 417,Mid-Market,Annual,1912,22,5,2,10,0
+COMP_0418,Apex Industries 418,Mid-Market,Annual,2588,26,13,8,5,0
+COMP_0419,Alpha Logistics 419,Mid-Market,Annual,4142,20,9,1,9,0
+COMP_0420,Global Tech Solutions 420,SMB,Monthly,1125,23,4,3,10,0
+COMP_0421,Apex Industries 421,SMB,Annual,1444,21,10,0,6,0
+COMP_0422,Alpha Logistics 422,SMB,Annual,775,28,0,1,8,0
+COMP_0423,Global Tech Solutions 423,Enterprise,Annual,5770,14,1,4,6,0
+COMP_0424,Apex Industries 424,Mid-Market,Annual,4650,17,7,9,8,0
+COMP_0425,Alpha Logistics 425,Enterprise,Monthly,6628,14,46,4,4,1
+COMP_0426,Global Tech Solutions 426,Mid-Market,Monthly,2161,20,43,11,6,1
+COMP_0427,Apex Industries 427,Mid-Market,Annual,4494,14,1,3,5,0
+COMP_0428,Alpha Logistics 428,SMB,Monthly,980,18,4,5,9,0
+COMP_0429,Global Tech Solutions 429,Mid-Market,Monthly,4464,15,3,7,8,0
+COMP_0430,Apex Industries 430,Enterprise,Monthly,9008,11,74,10,1,1
+COMP_0431,Alpha Logistics 431,Enterprise,Annual,7466,25,6,1,9,0
+COMP_0432,Global Tech Solutions 432,SMB,Annual,772,14,57,6,1,1
+COMP_0433,Apex Industries 433,Mid-Market,Annual,4415,16,7,7,8,0
+COMP_0434,Alpha Logistics 434,Enterprise,Monthly,12980,6,62,13,3,1
+COMP_0435,Global Tech Solutions 435,Enterprise,Annual,6998,8,53,14,2,1
+COMP_0436,Apex Industries 436,SMB,Annual,1230,5,54,9,4,1
+COMP_0437,Alpha Logistics 437,Enterprise,Annual,14428,24,5,0,6,0
+COMP_0438,Global Tech Solutions 438,SMB,Monthly,778,26,3,8,8,0
+COMP_0439,Apex Industries 439,SMB,Annual,1185,14,1,2,9,0
+COMP_0440,Alpha Logistics 440,Enterprise,Monthly,9318,29,0,5,9,0
+COMP_0441,Global Tech Solutions 441,Enterprise,Monthly,12064,7,13,9,7,0
+COMP_0442,Apex Industries 442,SMB,Annual,814,7,13,9,5,0
+COMP_0443,Alpha Logistics 443,Mid-Market,Monthly,2530,21,0,8,8,0
+COMP_0444,Global Tech Solutions 444,Mid-Market,Annual,2316,9,7,2,5,0
+COMP_0445,Apex Industries 445,SMB,Monthly,1198,10,13,4,10,0
+COMP_0446,Alpha Logistics 446,SMB,Annual,1280,25,3,4,10,0
+COMP_0447,Global Tech Solutions 447,SMB,Monthly,1434,1,69,13,3,1
+COMP_0448,Apex Industries 448,SMB,Monthly,728,18,10,6,6,0
+COMP_0449,Alpha Logistics 449,Mid-Market,Monthly,4991,11,7,3,10,0
+COMP_0450,Global Tech Solutions 450,Enterprise,Monthly,8500,7,11,3,7,0
+COMP_0451,Apex Industries 451,SMB,Annual,972,4,57,11,3,1
+COMP_0452,Alpha Logistics 452,Mid-Market,Monthly,3593,25,6,8,9,0
+COMP_0453,Global Tech Solutions 453,Mid-Market,Monthly,2117,15,12,3,10,0
+COMP_0454,Apex Industries 454,SMB,Annual,1386,10,7,3,7,0
+COMP_0455,Alpha Logistics 455,Enterprise,Annual,6823,14,12,5,9,0
+COMP_0456,Global Tech Solutions 456,Mid-Market,Monthly,1675,26,7,5,6,0
+COMP_0457,Apex Industries 457,Enterprise,Monthly,7242,3,48,11,3,1
+COMP_0458,Alpha Logistics 458,Mid-Market,Monthly,4204,12,72,6,6,1
+COMP_0459,Global Tech Solutions 459,Enterprise,Annual,11990,28,1,2,5,0
+COMP_0460,Apex Industries 460,Enterprise,Monthly,10160,19,5,8,8,0
+COMP_0461,Alpha Logistics 461,Enterprise,Annual,8134,20,13,5,8,0
+COMP_0462,Global Tech Solutions 462,Mid-Market,Monthly,3601,27,0,5,6,0
+COMP_0463,Apex Industries 463,SMB,Annual,1107,25,0,4,6,0
+COMP_0464,Alpha Logistics 464,Mid-Market,Monthly,4990,10,10,2,7,0
+COMP_0465,Global Tech Solutions 465,SMB,Monthly,1232,8,76,7,2,1
+COMP_0466,Apex Industries 466,Mid-Market,Annual,2864,1,73,4,2,1
+COMP_0467,Alpha Logistics 467,Mid-Market,Monthly,4698,12,10,2,8,0
+COMP_0468,Global Tech Solutions 468,SMB,Annual,837,23,12,3,5,0
+COMP_0469,Apex Industries 469,Mid-Market,Monthly,1866,15,4,4,5,0
+COMP_0470,Alpha Logistics 470,SMB,Monthly,670,25,0,9,6,0
+COMP_0471,Global Tech Solutions 471,Enterprise,Annual,8267,21,9,8,5,0
+COMP_0472,Apex Industries 472,SMB,Monthly,1105,24,5,3,5,0
+COMP_0473,Alpha Logistics 473,Enterprise,Monthly,14783,4,60,8,5,1
+COMP_0474,Global Tech Solutions 474,SMB,Annual,1123,16,9,9,7,0
+COMP_0475,Apex Industries 475,Mid-Market,Annual,2771,10,11,0,7,0
+COMP_0476,Alpha Logistics 476,SMB,Monthly,1348,17,12,9,8,0
+COMP_0477,Global Tech Solutions 477,Enterprise,Monthly,8273,9,10,5,7,0
+COMP_0478,Apex Industries 478,Mid-Market,Monthly,3924,20,2,6,10,0
+COMP_0479,Alpha Logistics 479,SMB,Monthly,1127,20,3,9,8,0
+COMP_0480,Global Tech Solutions 480,Mid-Market,Annual,3717,11,9,7,9,0
+COMP_0481,Apex Industries 481,Mid-Market,Monthly,3759,25,10,0,7,0
+COMP_0482,Alpha Logistics 482,Mid-Market,Annual,3016,14,9,3,9,0
+COMP_0483,Global Tech Solutions 483,Mid-Market,Annual,3586,1,55,9,3,1
+COMP_0484,Apex Industries 484,Mid-Market,Annual,1868,19,11,1,7,0
+COMP_0485,Alpha Logistics 485,Mid-Market,Annual,4304,12,14,0,9,0
+COMP_0486,Global Tech Solutions 486,SMB,Annual,1064,13,9,7,5,0
+COMP_0487,Apex Industries 487,Enterprise,Annual,8699,18,13,5,5,0
+COMP_0488,Alpha Logistics 488,Mid-Market,Monthly,3003,15,9,4,5,0
+COMP_0489,Global Tech Solutions 489,SMB,Annual,1191,13,75,11,7,1
+COMP_0490,Apex Industries 490,SMB,Annual,1425,2,56,4,2,1
+COMP_0491,Alpha Logistics 491,Mid-Market,Annual,2523,27,0,9,7,0
+COMP_0492,Global Tech Solutions 492,Mid-Market,Annual,3098,12,7,7,6,0
+COMP_0493,Apex Industries 493,Mid-Market,Annual,4284,16,12,9,9,0
+COMP_0494,Alpha Logistics 494,Enterprise,Annual,12069,8,9,8,6,0
+COMP_0495,Global Tech Solutions 495,Mid-Market,Monthly,2889,5,66,6,6,1
+COMP_0496,Apex Industries 496,Mid-Market,Monthly,1568,13,1,6,6,0
+COMP_0497,Alpha Logistics 497,Mid-Market,Monthly,3846,21,0,7,8,0
+COMP_0498,Global Tech Solutions 498,Enterprise,Annual,11218,13,13,2,5,0
+COMP_0499,Apex Industries 499,SMB,Annual,1238,16,7,3,10,0
+COMP_0500,Alpha Logistics 500,SMB,Monthly,1342,7,67,7,4,1
+COMP_0501,Global Tech Solutions 501,Mid-Market,Annual,3750,8,6,6,5,0
+COMP_0502,Apex Industries 502,Mid-Market,Annual,1560,11,42,12,1,1
+COMP_0503,Alpha Logistics 503,Mid-Market,Annual,2445,22,10,2,6,0
+COMP_0504,Global Tech Solutions 504,SMB,Annual,1299,2,45,8,3,1
+COMP_0505,Apex Industries 505,Mid-Market,Annual,2837,28,5,7,5,0
+COMP_0506,Alpha Logistics 506,Enterprise,Annual,14449,15,1,5,9,0
+COMP_0507,Global Tech Solutions 507,SMB,Annual,980,13,40,6,6,1
+COMP_0508,Apex Industries 508,SMB,Annual,736,27,0,6,5,0
+COMP_0509,Alpha Logistics 509,SMB,Monthly,1473,12,0,1,6,0
+COMP_0510,Global Tech Solutions 510,SMB,Monthly,1452,14,8,1,6,0
+COMP_0511,Apex Industries 511,Mid-Market,Monthly,2827,19,3,1,7,0
+COMP_0512,Alpha Logistics 512,Mid-Market,Monthly,3026,26,4,0,10,0
+COMP_0513,Global Tech Solutions 513,SMB,Monthly,1166,4,84,3,5,1
+COMP_0514,Apex Industries 514,SMB,Annual,689,14,3,6,10,0
+COMP_0515,Alpha Logistics 515,Enterprise,Annual,10668,11,11,4,8,0
+COMP_0516,Global Tech Solutions 516,Enterprise,Annual,11313,1,46,6,3,1
+COMP_0517,Apex Industries 517,Mid-Market,Monthly,1774,18,12,0,7,0
+COMP_0518,Alpha Logistics 518,SMB,Monthly,731,7,63,12,5,1
+COMP_0519,Global Tech Solutions 519,SMB,Annual,541,1,70,11,6,1
+COMP_0520,Apex Industries 520,Enterprise,Monthly,5785,25,8,0,9,0
+COMP_0521,Alpha Logistics 521,Mid-Market,Annual,4051,12,5,8,9,0
+COMP_0522,Global Tech Solutions 522,Mid-Market,Monthly,3934,25,1,1,5,0
+COMP_0523,Apex Industries 523,SMB,Annual,1114,8,11,0,8,0
+COMP_0524,Alpha Logistics 524,SMB,Annual,1182,1,53,10,4,1
+COMP_0525,Global Tech Solutions 525,SMB,Annual,1362,19,10,5,8,0
+COMP_0526,Apex Industries 526,Mid-Market,Annual,2514,13,6,5,5,0
+COMP_0527,Alpha Logistics 527,Mid-Market,Annual,3411,17,8,4,7,0
+COMP_0528,Global Tech Solutions 528,Mid-Market,Annual,2102,8,84,7,3,1
+COMP_0529,Apex Industries 529,Enterprise,Monthly,12151,22,2,3,6,0
+COMP_0530,Alpha Logistics 530,SMB,Annual,1232,13,13,2,8,0
+COMP_0531,Global Tech Solutions 531,SMB,Annual,1224,25,14,9,8,0
+COMP_0532,Apex Industries 532,SMB,Monthly,1352,14,57,10,3,1
+COMP_0533,Alpha Logistics 533,SMB,Monthly,923,17,4,6,9,0
+COMP_0534,Global Tech Solutions 534,Mid-Market,Annual,4644,22,0,8,5,0
+COMP_0535,Apex Industries 535,SMB,Annual,1067,13,2,0,8,0
+COMP_0536,Alpha Logistics 536,SMB,Annual,889,13,4,6,6,0
+COMP_0537,Global Tech Solutions 537,SMB,Annual,841,17,6,9,7,0
+COMP_0538,Apex Industries 538,Mid-Market,Monthly,2892,9,47,7,7,1
+COMP_0539,Alpha Logistics 539,Mid-Market,Annual,4343,15,5,6,6,0
+COMP_0540,Global Tech Solutions 540,Enterprise,Annual,12730,23,4,0,10,0
+COMP_0541,Apex Industries 541,SMB,Monthly,992,13,12,4,9,0
+COMP_0542,Alpha Logistics 542,Mid-Market,Annual,4096,24,0,2,5,0
+COMP_0543,Global Tech Solutions 543,Mid-Market,Annual,2148,1,69,9,5,1
+COMP_0544,Apex Industries 544,Mid-Market,Annual,3373,27,5,3,9,0
+COMP_0545,Alpha Logistics 545,Mid-Market,Monthly,2067,16,13,1,10,0
+COMP_0546,Global Tech Solutions 546,Mid-Market,Annual,4758,22,7,3,7,0
+COMP_0547,Apex Industries 547,Enterprise,Monthly,5358,9,12,2,7,0
+COMP_0548,Alpha Logistics 548,Mid-Market,Annual,4317,12,12,0,7,0
+COMP_0549,Global Tech Solutions 549,Mid-Market,Annual,1944,21,0,9,7,0
+COMP_0550,Apex Industries 550,SMB,Monthly,638,23,1,7,6,0
+COMP_0551,Alpha Logistics 551,Mid-Market,Monthly,3670,12,13,4,7,0
+COMP_0552,Global Tech Solutions 552,SMB,Monthly,1316,19,14,3,7,0
+COMP_0553,Apex Industries 553,Mid-Market,Monthly,2241,27,3,9,6,0
+COMP_0554,Alpha Logistics 554,Mid-Market,Monthly,3541,1,51,10,2,1
+COMP_0555,Global Tech Solutions 555,SMB,Annual,949,16,1,3,9,0
+COMP_0556,Apex Industries 556,Mid-Market,Annual,3967,3,70,6,5,1
+COMP_0557,Alpha Logistics 557,Enterprise,Monthly,11416,27,8,4,8,0
+COMP_0558,Global Tech Solutions 558,Enterprise,Annual,8170,22,9,3,9,0
+COMP_0559,Apex Industries 559,SMB,Monthly,1370,11,7,0,5,0
+COMP_0560,Alpha Logistics 560,Mid-Market,Monthly,2858,26,7,2,5,0
+COMP_0561,Global Tech Solutions 561,SMB,Annual,772,11,3,9,5,0
+COMP_0562,Apex Industries 562,Mid-Market,Annual,1562,5,82,15,2,1
+COMP_0563,Alpha Logistics 563,Enterprise,Monthly,11905,16,3,7,9,0
+COMP_0564,Global Tech Solutions 564,Enterprise,Annual,7834,22,12,6,5,0
+COMP_0565,Apex Industries 565,Mid-Market,Monthly,4756,20,8,1,8,0
+COMP_0566,Alpha Logistics 566,Mid-Market,Annual,2728,9,12,0,6,0
+COMP_0567,Global Tech Solutions 567,Mid-Market,Monthly,4319,24,1,2,8,0
+COMP_0568,Apex Industries 568,Mid-Market,Annual,4785,15,12,4,9,0
+COMP_0569,Alpha Logistics 569,SMB,Monthly,618,10,61,12,2,1
+COMP_0570,Global Tech Solutions 570,Mid-Market,Annual,1634,6,77,6,5,1
+COMP_0571,Apex Industries 571,Mid-Market,Annual,2374,15,1,2,7,0
+COMP_0572,Alpha Logistics 572,SMB,Annual,743,24,0,2,6,0
+COMP_0573,Global Tech Solutions 573,Mid-Market,Monthly,3635,6,50,9,5,1
+COMP_0574,Apex Industries 574,Mid-Market,Monthly,4535,1,67,5,5,1
+COMP_0575,Alpha Logistics 575,SMB,Annual,717,9,8,8,10,0
+COMP_0576,Global Tech Solutions 576,SMB,Annual,676,8,47,3,2,1
+COMP_0577,Apex Industries 577,Enterprise,Annual,8211,25,2,3,6,0
+COMP_0578,Alpha Logistics 578,SMB,Monthly,1175,4,50,13,1,1
+COMP_0579,Global Tech Solutions 579,Mid-Market,Monthly,2473,19,6,9,9,0
+COMP_0580,Apex Industries 580,Mid-Market,Annual,4481,7,12,3,8,0
+COMP_0581,Alpha Logistics 581,Mid-Market,Annual,3277,8,53,3,5,1
+COMP_0582,Global Tech Solutions 582,SMB,Annual,1069,20,0,1,6,0
+COMP_0583,Apex Industries 583,Mid-Market,Annual,4956,23,9,0,6,0
+COMP_0584,Alpha Logistics 584,Mid-Market,Annual,3137,22,4,5,9,0
+COMP_0585,Global Tech Solutions 585,Mid-Market,Monthly,4609,2,74,7,1,1
+COMP_0586,Apex Industries 586,Mid-Market,Annual,2864,16,50,11,3,1
+COMP_0587,Alpha Logistics 587,Enterprise,Monthly,9761,24,14,4,7,0
+COMP_0588,Global Tech Solutions 588,Enterprise,Annual,10867,18,14,8,10,0
+COMP_0589,Apex Industries 589,Enterprise,Annual,11963,17,42,12,4,1
+COMP_0590,Alpha Logistics 590,Enterprise,Monthly,12166,21,8,3,7,0
+COMP_0591,Global Tech Solutions 591,Enterprise,Monthly,12929,24,4,4,9,0
+COMP_0592,Apex Industries 592,Mid-Market,Monthly,4407,21,8,4,8,0
+COMP_0593,Alpha Logistics 593,Enterprise,Annual,12269,16,9,4,7,0
+COMP_0594,Global Tech Solutions 594,Mid-Market,Annual,1741,12,5,9,10,0
+COMP_0595,Apex Industries 595,SMB,Monthly,1371,18,8,8,6,0
+COMP_0596,Alpha Logistics 596,Mid-Market,Annual,4510,13,6,9,7,0
+COMP_0597,Global Tech Solutions 597,Mid-Market,Annual,4168,14,49,6,5,1
+COMP_0598,Apex Industries 598,Enterprise,Annual,6946,12,7,5,9,0
+COMP_0599,Alpha Logistics 599,Enterprise,Annual,7808,18,6,7,6,0
+COMP_0600,Global Tech Solutions 600,Enterprise,Monthly,11642,24,11,8,10,0
+COMP_0601,Apex Industries 601,Enterprise,Annual,8825,20,8,6,7,0
+COMP_0602,Alpha Logistics 602,Mid-Market,Annual,1568,18,10,2,8,0
+COMP_0603,Global Tech Solutions 603,Enterprise,Annual,11068,6,83,6,1,1
+COMP_0604,Apex Industries 604,Enterprise,Annual,8802,26,5,3,6,0
+COMP_0605,Alpha Logistics 605,Enterprise,Annual,9699,15,62,10,4,1
+COMP_0606,Global Tech Solutions 606,Mid-Market,Annual,3830,23,1,2,6,0
+COMP_0607,Apex Industries 607,Mid-Market,Annual,3859,15,14,0,7,0
+COMP_0608,Alpha Logistics 608,Mid-Market,Monthly,2245,15,8,5,6,0
+COMP_0609,Global Tech Solutions 609,Mid-Market,Annual,3188,15,67,3,2,1
+COMP_0610,Apex Industries 610,Mid-Market,Annual,1776,1,53,12,3,1
+COMP_0611,Alpha Logistics 611,Enterprise,Monthly,5364,13,0,0,5,0
+COMP_0612,Global Tech Solutions 612,SMB,Monthly,991,23,0,5,8,0
+COMP_0613,Apex Industries 613,Mid-Market,Annual,3413,10,2,0,7,0
+COMP_0614,Alpha Logistics 614,Enterprise,Annual,6863,22,11,6,9,0
+COMP_0615,Global Tech Solutions 615,SMB,Annual,866,11,5,2,8,0
+COMP_0616,Apex Industries 616,SMB,Monthly,1411,5,57,9,4,1
+COMP_0617,Alpha Logistics 617,Enterprise,Monthly,13016,1,72,10,5,1
+COMP_0618,Global Tech Solutions 618,Mid-Market,Monthly,3337,24,1,0,7,0
+COMP_0619,Apex Industries 619,SMB,Annual,786,13,56,6,4,1
+COMP_0620,Alpha Logistics 620,SMB,Monthly,971,13,13,4,5,0
+COMP_0621,Global Tech Solutions 621,Enterprise,Annual,10442,19,12,5,10,0
+COMP_0622,Apex Industries 622,Mid-Market,Annual,3071,20,9,8,6,0
+COMP_0623,Alpha Logistics 623,Mid-Market,Annual,2121,11,13,0,8,0
+COMP_0624,Global Tech Solutions 624,Mid-Market,Monthly,3525,16,61,6,4,1
+COMP_0625,Apex Industries 625,Mid-Market,Annual,2700,26,3,9,8,0
+COMP_0626,Alpha Logistics 626,Mid-Market,Monthly,4933,23,4,7,10,0
+COMP_0627,Global Tech Solutions 627,Mid-Market,Annual,1813,24,14,9,10,0
+COMP_0628,Apex Industries 628,SMB,Annual,749,9,7,8,9,0
+COMP_0629,Alpha Logistics 629,Enterprise,Annual,6137,17,9,2,6,0
+COMP_0630,Global Tech Solutions 630,Mid-Market,Annual,3644,21,3,1,5,0
+COMP_0631,Apex Industries 631,SMB,Monthly,1129,26,4,3,8,0
+COMP_0632,Alpha Logistics 632,SMB,Annual,572,15,41,7,3,1
+COMP_0633,Global Tech Solutions 633,Mid-Market,Monthly,4376,10,54,3,1,1
+COMP_0634,Apex Industries 634,Mid-Market,Monthly,1636,21,13,2,8,0
+COMP_0635,Alpha Logistics 635,Enterprise,Monthly,8637,8,68,12,1,1
+COMP_0636,Global Tech Solutions 636,Mid-Market,Annual,4558,24,11,0,7,0
+COMP_0637,Apex Industries 637,Mid-Market,Annual,3656,23,2,1,8,0
+COMP_0638,Alpha Logistics 638,Mid-Market,Annual,4094,18,7,0,6,0
+COMP_0639,Global Tech Solutions 639,Mid-Market,Monthly,4610,27,5,7,10,0
+COMP_0640,Apex Industries 640,Mid-Market,Monthly,2161,10,9,4,5,0
+COMP_0641,Alpha Logistics 641,Enterprise,Annual,11337,5,53,11,1,1
+COMP_0642,Global Tech Solutions 642,Mid-Market,Monthly,4177,20,12,2,7,0
+COMP_0643,Apex Industries 643,Mid-Market,Annual,3808,20,14,6,8,0
+COMP_0644,Alpha Logistics 644,Mid-Market,Monthly,4997,21,1,7,8,0
+COMP_0645,Global Tech Solutions 645,Enterprise,Annual,9152,6,71,9,3,1
+COMP_0646,Apex Industries 646,SMB,Monthly,612,16,9,6,7,0
+COMP_0647,Alpha Logistics 647,Mid-Market,Annual,3623,8,6,1,5,0
+COMP_0648,Global Tech Solutions 648,Mid-Market,Monthly,4018,27,1,7,8,0
+COMP_0649,Apex Industries 649,SMB,Monthly,959,20,0,4,5,0
+COMP_0650,Alpha Logistics 650,Mid-Market,Monthly,4372,26,6,6,6,0
+COMP_0651,Global Tech Solutions 651,Enterprise,Annual,13733,14,63,3,7,1
+COMP_0652,Apex Industries 652,Mid-Market,Annual,4273,21,0,4,10,0
+COMP_0653,Alpha Logistics 653,Mid-Market,Annual,4004,7,14,0,5,0
+COMP_0654,Global Tech Solutions 654,SMB,Annual,1186,27,3,7,5,0
+COMP_0655,Apex Industries 655,Mid-Market,Annual,4810,14,73,9,5,1
+COMP_0656,Alpha Logistics 656,Enterprise,Monthly,11144,23,12,3,8,0
+COMP_0657,Global Tech Solutions 657,Mid-Market,Annual,4200,13,3,1,9,0
+COMP_0658,Apex Industries 658,Mid-Market,Annual,4219,2,50,10,5,1
+COMP_0659,Alpha Logistics 659,Mid-Market,Annual,4943,9,6,0,7,0
+COMP_0660,Global Tech Solutions 660,Mid-Market,Annual,1994,10,8,8,10,0
+COMP_0661,Apex Industries 661,Mid-Market,Monthly,3147,16,1,4,10,0
+COMP_0662,Alpha Logistics 662,SMB,Annual,631,22,11,5,7,0
+COMP_0663,Global Tech Solutions 663,Mid-Market,Monthly,2568,12,13,1,9,0
+COMP_0664,Apex Industries 664,Mid-Market,Annual,2924,22,0,9,6,0
+COMP_0665,Alpha Logistics 665,Enterprise,Monthly,8747,24,1,9,8,0
+COMP_0666,Global Tech Solutions 666,Enterprise,Monthly,8175,23,6,0,8,0
+COMP_0667,Apex Industries 667,Mid-Market,Annual,1949,9,12,3,6,0
+COMP_0668,Alpha Logistics 668,Enterprise,Monthly,10037,20,9,6,6,0
+COMP_0669,Global Tech Solutions 669,Enterprise,Annual,12427,22,5,5,9,0
+COMP_0670,Apex Industries 670,Mid-Market,Monthly,4167,5,60,13,2,1
+COMP_0671,Alpha Logistics 671,Enterprise,Annual,7014,21,0,0,6,0
+COMP_0672,Global Tech Solutions 672,SMB,Monthly,1398,7,50,6,4,1
+COMP_0673,Apex Industries 673,Enterprise,Monthly,6098,18,0,7,5,0
+COMP_0674,Alpha Logistics 674,Mid-Market,Monthly,2257,9,4,3,8,0
+COMP_0675,Global Tech Solutions 675,Mid-Market,Monthly,1788,12,14,4,9,0
+COMP_0676,Apex Industries 676,SMB,Annual,1351,28,0,6,8,0
+COMP_0677,Alpha Logistics 677,Enterprise,Annual,14101,17,11,7,9,0
+COMP_0678,Global Tech Solutions 678,Mid-Market,Annual,2137,17,14,9,5,0
+COMP_0679,Apex Industries 679,SMB,Annual,1225,10,57,9,5,1
+COMP_0680,Alpha Logistics 680,SMB,Monthly,968,17,12,1,5,0
+COMP_0681,Global Tech Solutions 681,SMB,Annual,945,25,10,3,9,0
+COMP_0682,Apex Industries 682,Mid-Market,Monthly,1998,24,0,9,6,0
+COMP_0683,Alpha Logistics 683,Enterprise,Monthly,13549,1,63,4,4,1
+COMP_0684,Global Tech Solutions 684,Mid-Market,Monthly,2133,15,1,9,5,0
+COMP_0685,Apex Industries 685,SMB,Annual,1264,19,12,8,10,0
+COMP_0686,Alpha Logistics 686,Mid-Market,Monthly,3530,4,84,6,5,1
+COMP_0687,Global Tech Solutions 687,Mid-Market,Monthly,4567,25,10,2,8,0
+COMP_0688,Apex Industries 688,Mid-Market,Annual,1614,19,43,15,5,1
+COMP_0689,Alpha Logistics 689,SMB,Monthly,1447,22,9,8,7,0
+COMP_0690,Global Tech Solutions 690,Enterprise,Monthly,12355,16,2,9,5,0
+COMP_0691,Apex Industries 691,Mid-Market,Annual,3236,19,44,6,2,1
+COMP_0692,Alpha Logistics 692,Mid-Market,Annual,2757,17,10,7,8,0
+COMP_0693,Global Tech Solutions 693,Mid-Market,Annual,4582,13,14,1,6,0
+COMP_0694,Apex Industries 694,Mid-Market,Annual,3753,13,69,6,3,1
+COMP_0695,Alpha Logistics 695,Enterprise,Annual,7951,22,14,1,7,0
+COMP_0696,Global Tech Solutions 696,Mid-Market,Annual,4305,27,8,0,9,0
+COMP_0697,Apex Industries 697,Mid-Market,Annual,4698,13,9,1,7,0
+COMP_0698,Alpha Logistics 698,Mid-Market,Annual,1646,16,7,7,6,0
+COMP_0699,Global Tech Solutions 699,Enterprise,Monthly,8965,7,73,11,5,1
+COMP_0700,Apex Industries 700,Mid-Market,Annual,4953,14,12,1,5,0
+COMP_0701,Alpha Logistics 701,Mid-Market,Monthly,1911,23,10,6,10,0
+COMP_0702,Global Tech Solutions 702,Enterprise,Annual,8701,21,1,4,8,0
+COMP_0703,Apex Industries 703,Mid-Market,Annual,3910,6,78,6,2,1
+COMP_0704,Alpha Logistics 704,Enterprise,Annual,12398,25,5,8,5,0
+COMP_0705,Global Tech Solutions 705,Enterprise,Annual,6588,26,13,5,7,0
+COMP_0706,Apex Industries 706,SMB,Annual,590,3,53,4,6,1
+COMP_0707,Alpha Logistics 707,Mid-Market,Monthly,4860,26,0,4,9,0
+COMP_0708,Global Tech Solutions 708,SMB,Annual,1160,16,10,6,8,0
+COMP_0709,Apex Industries 709,Mid-Market,Monthly,1518,10,3,3,7,0
+COMP_0710,Alpha Logistics 710,Mid-Market,Monthly,3742,25,8,7,10,0
+COMP_0711,Global Tech Solutions 711,SMB,Annual,1225,17,1,9,10,0
+COMP_0712,Apex Industries 712,Mid-Market,Annual,3459,14,4,4,6,0
+COMP_0713,Alpha Logistics 713,Mid-Market,Monthly,3722,10,46,14,5,1
+COMP_0714,Global Tech Solutions 714,Mid-Market,Annual,2501,14,3,8,7,0
+COMP_0715,Apex Industries 715,Mid-Market,Annual,1948,14,3,8,8,0
+COMP_0716,Alpha Logistics 716,SMB,Monthly,1051,21,5,0,5,0
+COMP_0717,Global Tech Solutions 717,SMB,Annual,741,11,42,5,3,1
+COMP_0718,Apex Industries 718,SMB,Monthly,637,21,8,2,8,0
+COMP_0719,Alpha Logistics 719,Enterprise,Monthly,12651,10,2,3,7,0
+COMP_0720,Global Tech Solutions 720,SMB,Annual,679,15,8,9,9,0
+COMP_0721,Apex Industries 721,SMB,Annual,1211,11,5,8,7,0
+COMP_0722,Alpha Logistics 722,Enterprise,Annual,14779,1,58,12,2,1
+COMP_0723,Global Tech Solutions 723,Enterprise,Annual,13851,1,50,11,4,1
+COMP_0724,Apex Industries 724,SMB,Annual,1072,26,9,0,6,0
+COMP_0725,Alpha Logistics 725,Mid-Market,Monthly,1738,26,1,8,8,0
+COMP_0726,Global Tech Solutions 726,SMB,Annual,504,24,10,5,9,0
+COMP_0727,Apex Industries 727,Enterprise,Annual,13244,27,9,3,10,0
+COMP_0728,Alpha Logistics 728,SMB,Monthly,736,19,13,3,5,0
+COMP_0729,Global Tech Solutions 729,Mid-Market,Monthly,1744,11,5,2,10,0
+COMP_0730,Apex Industries 730,Enterprise,Monthly,6228,9,5,6,8,0
+COMP_0731,Alpha Logistics 731,Enterprise,Annual,12226,12,1,2,7,0
+COMP_0732,Global Tech Solutions 732,SMB,Monthly,555,21,1,1,10,0
+COMP_0733,Apex Industries 733,Mid-Market,Annual,1794,23,13,9,6,0
+COMP_0734,Alpha Logistics 734,Mid-Market,Annual,4187,19,1,7,7,0
+COMP_0735,Global Tech Solutions 735,Mid-Market,Annual,2355,9,9,3,8,0
+COMP_0736,Apex Industries 736,SMB,Monthly,1360,22,11,7,10,0
+COMP_0737,Alpha Logistics 737,Mid-Market,Annual,3564,11,0,0,5,0
+COMP_0738,Global Tech Solutions 738,SMB,Annual,1084,15,64,10,6,1
+COMP_0739,Apex Industries 739,Mid-Market,Annual,2792,17,53,11,6,1
+COMP_0740,Alpha Logistics 740,Mid-Market,Annual,2848,24,1,0,9,0
+COMP_0741,Global Tech Solutions 741,Mid-Market,Monthly,1804,25,12,3,10,0
+COMP_0742,Apex Industries 742,Mid-Market,Monthly,2530,6,58,9,5,1
+COMP_0743,Alpha Logistics 743,SMB,Monthly,859,9,4,9,5,0
+COMP_0744,Global Tech Solutions 744,Mid-Market,Annual,2316,16,11,7,8,0
+COMP_0745,Apex Industries 745,Mid-Market,Annual,2626,17,55,8,1,1
+COMP_0746,Alpha Logistics 746,SMB,Annual,529,1,66,8,4,1
+COMP_0747,Global Tech Solutions 747,Mid-Market,Annual,1692,1,79,9,6,1
+COMP_0748,Apex Industries 748,Mid-Market,Annual,3276,15,49,4,6,1
+COMP_0749,Alpha Logistics 749,SMB,Monthly,607,12,43,9,1,1
+COMP_0750,Global Tech Solutions 750,Mid-Market,Annual,3718,16,2,7,9,0
+COMP_0751,Apex Industries 751,Enterprise,Annual,11468,24,14,7,9,0
+COMP_0752,Alpha Logistics 752,SMB,Annual,1101,10,5,8,9,0
+COMP_0753,Global Tech Solutions 753,Mid-Market,Annual,4958,20,10,5,10,0
+COMP_0754,Apex Industries 754,Mid-Market,Annual,4778,13,10,5,5,0
+COMP_0755,Alpha Logistics 755,Enterprise,Monthly,13859,14,4,1,5,0
+COMP_0756,Global Tech Solutions 756,SMB,Monthly,1458,16,10,2,9,0
+COMP_0757,Apex Industries 757,Mid-Market,Monthly,3963,24,3,3,7,0
+COMP_0758,Alpha Logistics 758,Mid-Market,Annual,4341,19,3,3,10,0
+COMP_0759,Global Tech Solutions 759,SMB,Annual,1392,15,4,7,10,0
+COMP_0760,Apex Industries 760,SMB,Annual,937,18,1,0,8,0
+COMP_0761,Alpha Logistics 761,Enterprise,Annual,10793,17,8,9,10,0
+COMP_0762,Global Tech Solutions 762,Mid-Market,Monthly,4215,28,1,3,9,0
+COMP_0763,Apex Industries 763,Mid-Market,Annual,2596,25,9,3,6,0
+COMP_0764,Alpha Logistics 764,SMB,Annual,956,28,1,0,9,0
+COMP_0765,Global Tech Solutions 765,Enterprise,Annual,14298,16,9,2,5,0
+COMP_0766,Apex Industries 766,Mid-Market,Annual,4664,21,13,4,10,0
+COMP_0767,Alpha Logistics 767,SMB,Monthly,1197,11,8,5,10,0
+COMP_0768,Global Tech Solutions 768,SMB,Annual,1480,14,13,8,8,0
+COMP_0769,Apex Industries 769,Mid-Market,Annual,3883,1,83,14,1,1
+COMP_0770,Alpha Logistics 770,SMB,Annual,994,19,14,8,10,0
+COMP_0771,Global Tech Solutions 771,Enterprise,Annual,6948,16,9,0,8,0
+COMP_0772,Apex Industries 772,SMB,Monthly,746,11,6,8,8,0
+COMP_0773,Alpha Logistics 773,Enterprise,Monthly,11318,25,3,7,6,0
+COMP_0774,Global Tech Solutions 774,Mid-Market,Monthly,4177,22,12,1,9,0
+COMP_0775,Apex Industries 775,SMB,Monthly,1356,21,12,0,9,0
+COMP_0776,Alpha Logistics 776,Enterprise,Annual,14120,11,5,0,9,0
+COMP_0777,Global Tech Solutions 777,Mid-Market,Monthly,4984,26,13,5,7,0
+COMP_0778,Apex Industries 778,SMB,Annual,938,13,3,8,9,0
+COMP_0779,Alpha Logistics 779,SMB,Annual,777,12,9,6,6,0
+COMP_0780,Global Tech Solutions 780,Mid-Market,Monthly,2461,26,14,4,7,0
+COMP_0781,Apex Industries 781,Mid-Market,Annual,1928,8,76,5,6,1
+COMP_0782,Alpha Logistics 782,Mid-Market,Monthly,2398,27,0,0,7,0
+COMP_0783,Global Tech Solutions 783,Mid-Market,Annual,1638,23,2,1,6,0
+COMP_0784,Apex Industries 784,Mid-Market,Monthly,4489,8,12,0,9,0
+COMP_0785,Alpha Logistics 785,Enterprise,Monthly,10842,21,2,2,5,0
+COMP_0786,Global Tech Solutions 786,SMB,Monthly,690,1,84,8,5,1
+COMP_0787,Apex Industries 787,Mid-Market,Monthly,2755,18,5,7,6,0
+COMP_0788,Alpha Logistics 788,Mid-Market,Monthly,4205,7,71,6,5,1
+COMP_0789,Global Tech Solutions 789,Mid-Market,Annual,3982,16,12,9,8,0
+COMP_0790,Apex Industries 790,SMB,Annual,904,10,40,13,1,1
+COMP_0791,Alpha Logistics 791,Enterprise,Annual,14215,14,13,9,8,0
+COMP_0792,Global Tech Solutions 792,Mid-Market,Monthly,1693,1,72,7,1,1
+COMP_0793,Apex Industries 793,Mid-Market,Annual,4081,23,7,6,5,0
+COMP_0794,Alpha Logistics 794,Mid-Market,Monthly,4065,21,10,7,6,0
+COMP_0795,Global Tech Solutions 795,Enterprise,Annual,6519,16,6,2,9,0
+COMP_0796,Apex Industries 796,SMB,Annual,707,18,9,1,9,0
+COMP_0797,Alpha Logistics 797,SMB,Monthly,507,2,47,5,4,1
+COMP_0798,Global Tech Solutions 798,Mid-Market,Annual,3395,13,5,4,8,0
+COMP_0799,Apex Industries 799,Mid-Market,Annual,3839,17,8,0,10,0
+COMP_0800,Alpha Logistics 800,SMB,Annual,1284,21,2,1,8,0
+COMP_0801,Global Tech Solutions 801,SMB,Monthly,1028,10,14,8,6,0
+COMP_0802,Apex Industries 802,Enterprise,Monthly,14083,20,9,6,10,0
+COMP_0803,Alpha Logistics 803,Mid-Market,Annual,4372,19,9,5,10,0
+COMP_0804,Global Tech Solutions 804,Mid-Market,Annual,4620,12,8,8,8,0
+COMP_0805,Apex Industries 805,Mid-Market,Annual,2184,7,59,9,7,1
+COMP_0806,Alpha Logistics 806,SMB,Monthly,1348,16,6,4,10,0
+COMP_0807,Global Tech Solutions 807,SMB,Monthly,995,26,14,8,9,0
+COMP_0808,Apex Industries 808,SMB,Annual,1089,13,12,5,5,0
+COMP_0809,Alpha Logistics 809,Mid-Market,Annual,4104,9,8,5,6,0
+COMP_0810,Global Tech Solutions 810,Enterprise,Annual,7005,15,1,3,8,0
+COMP_0811,Apex Industries 811,SMB,Monthly,662,16,1,0,9,0
+COMP_0812,Alpha Logistics 812,SMB,Monthly,865,14,8,4,7,0
+COMP_0813,Global Tech Solutions 813,Enterprise,Annual,6772,20,11,8,10,0
+COMP_0814,Apex Industries 814,SMB,Annual,738,11,82,13,7,1
+COMP_0815,Alpha Logistics 815,SMB,Annual,571,13,2,7,8,0
+COMP_0816,Global Tech Solutions 816,Mid-Market,Monthly,3870,25,8,4,5,0
+COMP_0817,Apex Industries 817,Mid-Market,Annual,3374,19,47,11,1,1
+COMP_0818,Alpha Logistics 818,Mid-Market,Monthly,1502,5,76,8,4,1
+COMP_0819,Global Tech Solutions 819,Enterprise,Monthly,12170,25,4,2,8,0
+COMP_0820,Apex Industries 820,Mid-Market,Annual,1705,21,5,0,9,0
+COMP_0821,Alpha Logistics 821,SMB,Annual,768,10,1,8,8,0
+COMP_0822,Global Tech Solutions 822,Enterprise,Annual,8220,7,73,8,3,1
+COMP_0823,Apex Industries 823,Mid-Market,Monthly,3606,1,71,7,4,1
+COMP_0824,Alpha Logistics 824,Mid-Market,Monthly,4498,17,8,7,10,0
+COMP_0825,Global Tech Solutions 825,Mid-Market,Monthly,4121,14,1,8,10,0
+COMP_0826,Apex Industries 826,SMB,Annual,559,11,5,8,10,0
+COMP_0827,Alpha Logistics 827,Mid-Market,Annual,3030,1,72,7,7,1
+COMP_0828,Global Tech Solutions 828,Mid-Market,Monthly,3407,25,7,1,6,0
+COMP_0829,Apex Industries 829,SMB,Monthly,1481,18,9,6,7,0
+COMP_0830,Alpha Logistics 830,Mid-Market,Annual,4693,19,48,8,6,1
+COMP_0831,Global Tech Solutions 831,Mid-Market,Monthly,4166,13,4,0,9,0
+COMP_0832,Apex Industries 832,Mid-Market,Monthly,3643,26,8,7,10,0
+COMP_0833,Alpha Logistics 833,Enterprise,Annual,12982,28,0,1,5,0
+COMP_0834,Global Tech Solutions 834,Enterprise,Monthly,7100,22,8,2,9,0
+COMP_0835,Apex Industries 835,Mid-Market,Monthly,2397,23,9,4,7,0
+COMP_0836,Alpha Logistics 836,Mid-Market,Monthly,2585,16,6,2,8,0
+COMP_0837,Global Tech Solutions 837,SMB,Annual,504,12,3,6,7,0
+COMP_0838,Apex Industries 838,Mid-Market,Annual,4108,15,45,11,7,1
+COMP_0839,Alpha Logistics 839,Mid-Market,Monthly,4452,18,13,1,10,0
+COMP_0840,Global Tech Solutions 840,Mid-Market,Annual,3895,10,9,6,6,0
+COMP_0841,Apex Industries 841,Enterprise,Annual,9493,20,14,5,9,0
+COMP_0842,Alpha Logistics 842,Mid-Market,Annual,4695,16,47,13,6,1
+COMP_0843,Global Tech Solutions 843,Enterprise,Annual,13088,18,49,14,5,1
+COMP_0844,Apex Industries 844,SMB,Monthly,1253,14,5,8,10,0
+COMP_0845,Alpha Logistics 845,Enterprise,Monthly,7158,10,11,1,9,0
+COMP_0846,Global Tech Solutions 846,Mid-Market,Annual,2571,13,12,6,5,0
+COMP_0847,Apex Industries 847,Enterprise,Annual,7064,28,0,4,5,0
+COMP_0848,Alpha Logistics 848,SMB,Annual,748,25,2,5,8,0
+COMP_0849,Global Tech Solutions 849,Mid-Market,Monthly,2659,15,49,4,4,1
+COMP_0850,Apex Industries 850,Mid-Market,Monthly,4772,11,64,9,1,1
+COMP_0851,Alpha Logistics 851,Enterprise,Annual,13931,14,12,5,8,0
+COMP_0852,Global Tech Solutions 852,SMB,Monthly,1402,18,50,7,6,1
+COMP_0853,Apex Industries 853,Mid-Market,Monthly,3392,2,75,4,6,1
+COMP_0854,Alpha Logistics 854,SMB,Monthly,1055,24,12,8,5,0
+COMP_0855,Global Tech Solutions 855,Mid-Market,Monthly,3353,24,1,3,6,0
+COMP_0856,Apex Industries 856,Enterprise,Annual,8227,18,53,7,4,1
+COMP_0857,Alpha Logistics 857,Enterprise,Monthly,7745,25,14,7,6,0
+COMP_0858,Global Tech Solutions 858,Mid-Market,Annual,4885,3,79,7,6,1
+COMP_0859,Apex Industries 859,Mid-Market,Monthly,4926,18,40,7,4,1
+COMP_0860,Alpha Logistics 860,Enterprise,Monthly,10818,22,0,5,6,0
+COMP_0861,Global Tech Solutions 861,SMB,Monthly,918,8,69,13,1,1
+COMP_0862,Apex Industries 862,Mid-Market,Monthly,1543,13,14,0,10,0
+COMP_0863,Alpha Logistics 863,Mid-Market,Annual,4118,17,9,0,5,0
+COMP_0864,Global Tech Solutions 864,Mid-Market,Annual,2082,9,7,3,9,0
+COMP_0865,Apex Industries 865,Mid-Market,Monthly,4663,11,9,4,6,0
+COMP_0866,Alpha Logistics 866,Mid-Market,Monthly,2788,13,9,8,9,0
+COMP_0867,Global Tech Solutions 867,Enterprise,Annual,11198,26,1,6,5,0
+COMP_0868,Apex Industries 868,Enterprise,Annual,9025,12,13,6,10,0
+COMP_0869,Alpha Logistics 869,SMB,Annual,621,24,8,7,9,0
+COMP_0870,Global Tech Solutions 870,SMB,Monthly,931,20,14,4,5,0
+COMP_0871,Apex Industries 871,Mid-Market,Monthly,3948,17,12,4,5,0
+COMP_0872,Alpha Logistics 872,Mid-Market,Annual,4971,15,61,3,4,1
+COMP_0873,Global Tech Solutions 873,Mid-Market,Annual,4274,1,68,12,5,1
+COMP_0874,Apex Industries 874,Mid-Market,Monthly,2490,9,11,5,10,0
+COMP_0875,Alpha Logistics 875,Enterprise,Monthly,9579,5,72,12,4,1
+COMP_0876,Global Tech Solutions 876,Enterprise,Annual,5972,12,14,2,7,0
+COMP_0877,Apex Industries 877,SMB,Annual,826,22,2,4,8,0
+COMP_0878,Alpha Logistics 878,Mid-Market,Annual,2303,27,2,1,10,0
+COMP_0879,Global Tech Solutions 879,Enterprise,Annual,9402,22,11,9,5,0
+COMP_0880,Apex Industries 880,Mid-Market,Annual,3280,1,78,9,5,1
+COMP_0881,Alpha Logistics 881,Mid-Market,Monthly,2993,16,5,7,7,0
+COMP_0882,Global Tech Solutions 882,Mid-Market,Monthly,4485,28,0,1,6,0
+COMP_0883,Apex Industries 883,Enterprise,Monthly,11919,28,3,7,6,0
+COMP_0884,Alpha Logistics 884,Enterprise,Monthly,13835,25,0,3,10,0
+COMP_0885,Global Tech Solutions 885,SMB,Annual,1465,13,13,9,10,0
+COMP_0886,Apex Industries 886,Enterprise,Annual,13680,17,2,9,8,0
+COMP_0887,Alpha Logistics 887,Mid-Market,Annual,1553,20,8,0,10,0
+COMP_0888,Global Tech Solutions 888,Mid-Market,Annual,4075,7,13,4,7,0
+COMP_0889,Apex Industries 889,Enterprise,Monthly,8276,14,13,0,10,0
+COMP_0890,Alpha Logistics 890,Mid-Market,Monthly,2582,12,4,6,9,0
+COMP_0891,Global Tech Solutions 891,SMB,Annual,962,9,11,7,7,0
+COMP_0892,Apex Industries 892,SMB,Annual,1250,11,4,2,8,0
+COMP_0893,Alpha Logistics 893,SMB,Monthly,1335,20,10,2,9,0
+COMP_0894,Global Tech Solutions 894,Mid-Market,Annual,2454,16,3,6,9,0
+COMP_0895,Apex Industries 895,Mid-Market,Annual,3933,5,52,9,2,1
+COMP_0896,Alpha Logistics 896,Mid-Market,Monthly,3129,9,4,2,7,0
+COMP_0897,Global Tech Solutions 897,Mid-Market,Monthly,4281,11,68,11,5,1
+COMP_0898,Apex Industries 898,SMB,Annual,1411,12,13,2,8,0
+COMP_0899,Alpha Logistics 899,Enterprise,Annual,11683,14,10,6,6,0
+COMP_0900,Global Tech Solutions 900,Enterprise,Monthly,5277,10,54,5,6,1
+COMP_0901,Apex Industries 901,Mid-Market,Annual,1894,16,7,0,7,0
+COMP_0902,Alpha Logistics 902,Enterprise,Annual,14744,19,3,5,6,0
+COMP_0903,Global Tech Solutions 903,Enterprise,Monthly,10690,17,10,7,7,0
+COMP_0904,Apex Industries 904,Mid-Market,Annual,4140,7,11,0,7,0
+COMP_0905,Alpha Logistics 905,Mid-Market,Monthly,4061,25,7,9,7,0
+COMP_0906,Global Tech Solutions 906,SMB,Annual,693,1,81,12,3,1
+COMP_0907,Apex Industries 907,SMB,Monthly,786,11,14,2,9,0
+COMP_0908,Alpha Logistics 908,Mid-Market,Annual,1870,15,13,2,10,0
+COMP_0909,Global Tech Solutions 909,Mid-Market,Annual,2357,16,48,7,1,1
+COMP_0910,Apex Industries 910,Mid-Market,Annual,2290,1,62,5,4,1
+COMP_0911,Alpha Logistics 911,Mid-Market,Annual,2157,24,4,8,6,0
+COMP_0912,Global Tech Solutions 912,Mid-Market,Monthly,4889,13,3,2,5,0
+COMP_0913,Apex Industries 913,Mid-Market,Monthly,4283,14,53,14,2,1
+COMP_0914,Alpha Logistics 914,Mid-Market,Annual,2892,9,11,3,5,0
+COMP_0915,Global Tech Solutions 915,Mid-Market,Annual,1883,28,3,0,10,0
+COMP_0916,Apex Industries 916,Mid-Market,Monthly,3609,13,52,8,3,1
+COMP_0917,Alpha Logistics 917,Mid-Market,Monthly,4052,9,12,0,6,0
+COMP_0918,Global Tech Solutions 918,SMB,Annual,1461,26,12,4,10,0
+COMP_0919,Apex Industries 919,SMB,Annual,1275,21,8,4,10,0
+COMP_0920,Alpha Logistics 920,Enterprise,Annual,14915,24,3,6,8,0
+COMP_0921,Global Tech Solutions 921,SMB,Monthly,1003,9,82,12,2,1
+COMP_0922,Apex Industries 922,Mid-Market,Annual,3608,27,8,3,8,0
+COMP_0923,Alpha Logistics 923,SMB,Monthly,870,24,12,6,8,0
+COMP_0924,Global Tech Solutions 924,SMB,Annual,602,25,9,3,10,0
+COMP_0925,Apex Industries 925,Mid-Market,Monthly,4232,22,5,2,6,0
+COMP_0926,Alpha Logistics 926,Enterprise,Annual,14968,25,9,5,7,0
+COMP_0927,Global Tech Solutions 927,Mid-Market,Annual,1655,21,12,3,8,0
+COMP_0928,Apex Industries 928,Mid-Market,Annual,4949,22,6,2,8,0
+COMP_0929,Alpha Logistics 929,Mid-Market,Monthly,2422,5,46,13,2,1
+COMP_0930,Global Tech Solutions 930,Mid-Market,Annual,4415,22,9,4,5,0
+COMP_0931,Apex Industries 931,Enterprise,Annual,6696,26,2,6,10,0
+COMP_0932,Alpha Logistics 932,SMB,Annual,1157,4,42,8,1,1
+COMP_0933,Global Tech Solutions 933,SMB,Annual,1381,16,2,9,9,0
+COMP_0934,Apex Industries 934,Mid-Market,Monthly,2474,24,0,4,8,0
+COMP_0935,Alpha Logistics 935,Enterprise,Monthly,10241,1,76,12,1,1
+COMP_0936,Global Tech Solutions 936,Mid-Market,Monthly,3935,21,12,5,6,0
+COMP_0937,Apex Industries 937,Enterprise,Annual,12557,20,9,9,9,0
+COMP_0938,Alpha Logistics 938,SMB,Monthly,1071,15,11,1,10,0
+COMP_0939,Global Tech Solutions 939,Enterprise,Annual,11589,10,4,2,7,0
+COMP_0940,Apex Industries 940,Mid-Market,Annual,3507,2,72,4,4,1
+COMP_0941,Alpha Logistics 941,Mid-Market,Annual,2863,27,9,2,8,0
+COMP_0942,Global Tech Solutions 942,Mid-Market,Annual,3887,9,81,6,3,1
+COMP_0943,Apex Industries 943,Mid-Market,Monthly,1703,11,51,11,3,1
+COMP_0944,Alpha Logistics 944,SMB,Monthly,952,7,12,5,7,0
+COMP_0945,Global Tech Solutions 945,Mid-Market,Monthly,1891,9,9,1,10,0
+COMP_0946,Apex Industries 946,Enterprise,Annual,5492,22,8,7,10,0
+COMP_0947,Alpha Logistics 947,Enterprise,Annual,13811,21,0,5,9,0
+COMP_0948,Global Tech Solutions 948,SMB,Annual,1133,20,13,6,8,0
+COMP_0949,Apex Industries 949,SMB,Annual,993,1,59,6,1,1
+COMP_0950,Alpha Logistics 950,Mid-Market,Annual,4440,16,55,12,6,1
+COMP_0951,Global Tech Solutions 951,Mid-Market,Annual,1904,13,14,2,6,0
+COMP_0952,Apex Industries 952,Mid-Market,Annual,2107,15,0,7,6,0
+COMP_0953,Alpha Logistics 953,Enterprise,Annual,14467,11,58,9,2,1
+COMP_0954,Global Tech Solutions 954,SMB,Monthly,505,15,7,3,10,0
+COMP_0955,Apex Industries 955,Mid-Market,Monthly,4375,1,77,12,7,1
+COMP_0956,Alpha Logistics 956,Mid-Market,Monthly,4691,23,13,8,6,0
+COMP_0957,Global Tech Solutions 957,Mid-Market,Monthly,3337,11,12,9,10,0
+COMP_0958,Apex Industries 958,Enterprise,Annual,10258,7,80,4,1,1
+COMP_0959,Alpha Logistics 959,Enterprise,Monthly,13548,27,10,5,5,0
+COMP_0960,Global Tech Solutions 960,SMB,Monthly,1389,1,65,7,6,1
+COMP_0961,Apex Industries 961,Enterprise,Annual,11102,1,70,9,4,1
+COMP_0962,Alpha Logistics 962,Mid-Market,Annual,1865,25,0,9,5,0
+COMP_0963,Global Tech Solutions 963,Mid-Market,Monthly,3222,25,10,2,9,0
+COMP_0964,Apex Industries 964,Mid-Market,Annual,1954,14,56,13,3,1
+COMP_0965,Alpha Logistics 965,Mid-Market,Annual,1603,9,54,12,4,1
+COMP_0966,Global Tech Solutions 966,Mid-Market,Annual,1576,25,2,4,5,0
+COMP_0967,Apex Industries 967,SMB,Annual,1123,9,78,13,4,1
+COMP_0968,Alpha Logistics 968,Mid-Market,Annual,3437,8,11,9,9,0
+COMP_0969,Global Tech Solutions 969,Mid-Market,Annual,4829,12,3,7,5,0
+COMP_0970,Apex Industries 970,Mid-Market,Annual,4835,1,71,6,1,1
+COMP_0971,Alpha Logistics 971,Mid-Market,Annual,3878,9,10,1,10,0
+COMP_0972,Global Tech Solutions 972,SMB,Monthly,605,1,78,14,4,1
+COMP_0973,Apex Industries 973,SMB,Annual,1150,26,0,1,5,0
+COMP_0974,Alpha Logistics 974,Mid-Market,Annual,3073,13,14,8,6,0
+COMP_0975,Global Tech Solutions 975,Enterprise,Annual,13711,11,13,3,10,0
+COMP_0976,Apex Industries 976,Mid-Market,Monthly,3574,12,10,1,10,0
+COMP_0977,Alpha Logistics 977,Mid-Market,Annual,4847,29,0,9,5,0
+COMP_0978,Global Tech Solutions 978,Enterprise,Annual,13199,24,2,0,10,0
+COMP_0979,Apex Industries 979,Mid-Market,Monthly,1798,27,5,3,8,0
+COMP_0980,Alpha Logistics 980,Mid-Market,Monthly,2456,18,0,8,7,0
+COMP_0981,Global Tech Solutions 981,Mid-Market,Annual,4346,11,13,8,8,0
+COMP_0982,Apex Industries 982,SMB,Monthly,1478,8,44,6,5,1
+COMP_0983,Alpha Logistics 983,Enterprise,Annual,8667,15,11,8,8,0
+COMP_0984,Global Tech Solutions 984,Enterprise,Annual,10973,11,14,5,6,0
+COMP_0985,Apex Industries 985,SMB,Annual,1225,18,1,0,10,0
+COMP_0986,Alpha Logistics 986,Mid-Market,Annual,2974,8,14,9,10,0
+COMP_0987,Global Tech Solutions 987,Mid-Market,Monthly,1864,15,11,5,6,0
+COMP_0988,Apex Industries 988,Mid-Market,Annual,4406,17,13,8,10,0
+COMP_0989,Alpha Logistics 989,Mid-Market,Annual,3198,11,6,1,8,0
+COMP_0990,Global Tech Solutions 990,SMB,Monthly,692,8,13,5,9,0
+COMP_0991,Apex Industries 991,SMB,Monthly,1479,1,82,7,1,1
+COMP_0992,Alpha Logistics 992,Mid-Market,Annual,3800,23,0,3,6,0
+COMP_0993,Global Tech Solutions 993,Mid-Market,Monthly,4328,7,12,7,8,0
+COMP_0994,Apex Industries 994,Mid-Market,Annual,3404,24,13,6,8,0
+COMP_0995,Alpha Logistics 995,Mid-Market,Monthly,4350,13,14,8,8,0
+COMP_0996,Global Tech Solutions 996,Enterprise,Monthly,7217,8,6,6,5,0
+COMP_0997,Apex Industries 997,SMB,Monthly,1262,7,14,0,7,0
+COMP_0998,Alpha Logistics 998,Enterprise,Annual,7369,9,3,1,10,0
+COMP_0999,Global Tech Solutions 999,SMB,Annual,892,11,9,5,10,0
+COMP_1000,Apex Industries 1000,Mid-Market,Annual,2449,10,13,6,9,0
